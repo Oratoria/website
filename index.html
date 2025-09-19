@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Oratoria — Debate Club</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen antialiased selection:bg-[#E9D1B6] selection:text-[#3E2C1C]">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-8 md:py-12">
+        <header class="rounded-2xl soft-shadow card-surface border border-[rgba(139,94,60,0.18)] overflow-hidden">
+            <div class="brand-grad text-white px-6 md:px-10 py-6 flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="g1" x1="0" y1="0" x2="64" y2="64">
+                                <stop stop-color="#F1DCC5"/>
+                                <stop offset="1" stop-color="#E6C39D"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="32" cy="32" r="30" stroke="url(#g1)" stroke-width="3" fill="rgba(255,255,255,0.08)"/>
+                        <path d="M22 40c-4-4-7-10-7-15 4 0 11 3 15 7m12 8c4-4 7-10 7-15-4 0-11 3-15 7" stroke="#F7E7D3" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M24 26c3-4 8-6 8-6s5 2 8 6" stroke="#F7E7D3" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-extrabold tracking-wide">Oratoria</h1>
+                        <p class="text-white/80 text-sm md:text-base">Independent debate collective — by students, for community</p>
+                    </div>
+                </div>
+                <div class="hidden md:block text-right">
+                    <p class="text-xs uppercase tracking-wider text-white/70">Welcome</p>
+                    <p id="headerDisplayName" class="text-lg font-semibold">Alex Rivera</p>
+                </div>
+            </div>
+
+            <nav class="bg-[rgba(255,255,255,0.6)] flex flex-wrap items-center gap-2 px-4 py-3 md:px-8">
+                <button data-tab="home" class="tab-btn focus-ring px-4 py-2 rounded-xl text-[var(--dark)] bg-[rgba(210,180,140,0.25)] border border-[rgba(139,94,60,0.22)] font-semibold hover:bg-[rgba(210,180,140,0.4)] transition">Home</button>
+                <button data-tab="events" class="tab-btn focus-ring px-4 py-2 rounded-xl text-[var(--dark)] hover:bg-[rgba(210,180,140,0.2)] border border-transparent transition">Events</button>
+                <button data-tab="contact" class="tab-btn focus-ring px-4 py-2 rounded-xl text-[var(--dark)] hover:bg-[rgba(210,180,140,0.2)] border border-transparent transition">Contact</button>
+                <button data-tab="profile" class="tab-btn focus-ring px-4 py-2 rounded-xl text-[var(--dark)] hover:bg-[rgba(210,180,140,0.2)] border border-transparent transition">Profile</button>
+                <button data-tab="about" class="tab-btn focus-ring px-4 py-2 rounded-xl text-[var(--dark)] hover:bg-[rgba(210,180,140,0.2)] border border-transparent transition">About Us</button>
+
+                <div class="ml-auto flex items-center gap-3">
+                    <a href="https://discord.com/invite/4Yd-ORATORIA" target="_blank" rel="noopener noreferrer"
+                        class="focus-ring inline-flex items-center gap-2 bg-[var(--brown)] text-white px-4 py-2 rounded-xl hover:opacity-95 transition">
+                        <span>Join Discord</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="mt-8 space-y-8">
+            <section id="home" class="rounded-2xl soft-shadow card-surface border border-[rgba(139,94,60,0.18)] p-6 md:p-10">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <span class="inline-block badge px-3 py-1 rounded-full text-sm mb-4">Community-led • Open to all</span>
+                        <h2 class="text-3xl md:text-4xl font-extrabold leading-tight text-[var(--dark)]">Speak with purpose. Listen with care.</h2>
+                        <p class="mt-4 text-[var(--ink)]/85">
+                            Oratoria is an independent debate club formed by students from diverse backgrounds.
+                            We’re not tied to any school — just people who love ideas, argument, and community learning.
+                        </p>
+                        <div class="mt-6 flex flex-wrap gap-3">
+                            <button data-tab-jump="events" class="focus-ring inline-flex items-center gap-2 bg-[var(--lightBrown)] text-white px-5 py-3 rounded-xl hover:opacity-95 transition">
+                                Explore Events
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M5 12h14M12 5l7 7-7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                            <a href="https://discord.com/invite/4Yd-ORATORIA" target="_blank" rel="noopener noreferrer"
+                                class="focus-ring inline-flex items-center gap-2 bg-[rgba(139,94,60,0.12)] text-[var(--dark)] px-5 py-3 rounded-xl border border-[rgba(139,94,60,0.25)] hover:bg-[rgba(139,94,60,0.22)] transition">
+                                Join the Server
+                            </a>
+                        </div>
+                        <ul class="mt-8 grid grid-cols-3 gap-3 text-center">
+                            <li class="rounded-xl p-4 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.2)]">
+                                <p class="text-2xl font-black text-[var(--dark)]">60+</p>
+                                <p class="text-xs uppercase tracking-wider text-[var(--dark)]/70">Members</p>
+                            </li>
+                            <li class="rounded-xl p-4 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.2)]">
+                                <p class="text-2xl font-black text-[var(--dark)]">25</p>
+                                <p class="text-xs uppercase tracking-wider text-[var(--dark)]/70">Events held</p>
+                            </li>
+                            <li class="rounded-xl p-4 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.2)]">
+                                <p class="text-2xl font-black text-[var(--dark)]">Open</p>
+                                <p class="text-xs uppercase tracking-wider text-[var(--dark)]/70">To newcomers</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="relative">
+                        <div class="cert-wrap rounded-2xl p-6 md:p-8">
+                            <svg viewBox="0 0 520 300" class="w-full h-auto" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#F3E6D0"/>
+                                        <stop offset="1" stop-color="#E5CCA9"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="0" y="0" width="520" height="300" fill="url(#lg)" rx="18" />
+                                <text x="260" y="60" text-anchor="middle" font-size="26" fill="#3E2C1C" font-weight="700">Oratoria • Debate Club</text>
+                                <g transform="translate(80,90)">
+                                    <rect x="0" y="0" width="360" height="130" rx="12" fill="#F9EBDD" stroke="#C19A6B" stroke-width="2"/>
+                                    <text x="180" y="36" text-anchor="middle" font-size="20" fill="#3E2C1C" font-weight="600">Find your voice</text>
+                                    <text x="180" y="66" text-anchor="middle" font-size="15" fill="#5A4330">Weekly sessions • Friendly rounds • Open feedback</text>
+                                    <text x="180" y="96" text-anchor="middle" font-size="13" fill="#5A4330">No experience needed</text>
+                                </g>
+                                <g transform="translate(380,180)">
+                                    <rect x="-10" y="20" width="20" height="40" rx="10" fill="#8B5E3C"/>
+                                    <rect x="-25" y="-35" width="50" height="70" rx="18" fill="#D8B995" stroke="#8B5E3C" stroke-width="3"/>
+                                    <circle cx="0" cy="-10" r="14" fill="#F1DDC5"/>
+                                    <circle cx="0" cy="-10" r="10" fill="#C19A6B"/>
+                                </g>
+                            </svg>
+                            <p class="text-center mt-3 text-[var(--dark)]/80 text-sm">A gentle start: workshops, scrims, and supportive feedback</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="events" class="hidden-section rounded-2xl soft-shadow card-surface border border-[rgba(139,94,60,0.18)] p-6 md:p-8">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-[var(--dark)]">Events</h3>
+                        <p class="text-[var(--ink)]/80">Browse all sessions and upcoming meetups</p>
+                    </div>
+                    <label class="switch inline-flex items-center gap-3 cursor-pointer">
+                        <input id="upcomingToggle" type="checkbox" class="sr-only">
+                        <span class="w-10 h-6 bg-[rgba(139,94,60,0.2)] rounded-full relative transition">
+                            <b class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full bg-white shadow transition"></b>
+                        </span>
+                        <span class="text-sm font-semibold text-[var(--dark)]">Upcoming only</span>
+                    </label>
+                </div>
+
+                <div id="eventsList" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+            </section>
+
+            <section id="contact" class="hidden-section rounded-2xl soft-shadow card-surface border border-[rgba(139,94,60,0.18)] p-6 md:p-8">
+                <h3 class="text-2xl font-extrabold text-[var(--dark)]">Contact</h3>
+                <p class="text-[var(--ink)]/80">Reach out via email, phone, or socials. We’re friendly!</p>
+
+                <div class="mt-6 grid md:grid-cols-3 gap-6">
+                    <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                        <h4 class="font-bold text-[var(--dark)] mb-3">Email</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center justify-between gap-3">
+                                <a href="mailto:hello@oratoria.club" class="underline text-[var(--dark)]">hello@oratoria.club</a>
+                                <button data-copy="hello@oratoria.club" class="copy-btn text-sm px-3 py-1.5 rounded-lg bg-[var(--lightBrown)] text-white">Copy</button>
+                            </li>
+                            <li class="flex items-center justify-between gap-3">
+                                <a href="mailto:support@oratoria.club" class="underline text-[var(--dark)]">support@oratoria.club</a>
+                                <button data-copy="support@oratoria.club" class="copy-btn text-sm px-3 py-1.5 rounded-lg bg-[var(--lightBrown)] text-white">Copy</button>
+                            </li>
+                            <li class="flex items-center justify-between gap-3">
+                                <a href="mailto:press@oratoria.club" class="underline text-[var(--dark)]">press@oratoria.club</a>
+                                <button data-copy="press@oratoria.club" class="copy-btn text-sm px-3 py-1.5 rounded-lg bg-[var(--lightBrown)] text-white">Copy</button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                        <h4 class="font-bold text-[var(--dark)] mb-3">Phone</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center justify-between gap-3">
+                                <span class="text-[var(--dark)]">+1 (555) 210-6742</span>
+                                <button data-copy="+1 (555) 210-6742" class="copy-btn text-sm px-3 py-1.5 rounded-lg bg-[var(--lightBrown)] text-white">Copy</button>
+                            </li>
+                            <li class="flex items-center justify-between gap-3">
+                                <span class="text-[var(--dark)]">+1 (555) 904-1127</span>
+                                <button data-copy="+1 (555) 904-1127" class="copy-btn text-sm px-3 py-1.5 rounded-lg bg-[var(--lightBrown)] text-white">Copy</button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                        <h4 class="font-bold text-[var(--dark)] mb-3">Socials</h4>
+                        <div class="flex flex-col gap-2">
+                            <a href="https://instagram.com/oratoria.club" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-3 px-3 py-2 rounded-lg border border-[rgba(139,94,60,0.22)] hover:bg-[rgba(210,180,140,0.22)]">
+                                <span>@oratoria.club</span><span class="text-xs text-[var(--dark)]/60">Instagram</span>
+                            </a>
+                            <a href="https://x.com/oratoria_club" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-3 px-3 py-2 rounded-lg border border-[rgba(139,94,60,0.22)] hover:bg-[rgba(210,180,140,0.22)]">
+                                <span>@oratoria_club</span><span class="text-xs text-[var(--dark)]/60">X (Twitter)</span>
+                            </a>
+                            <a href="https://discord.com/invite/4Yd-ORATORIA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-3 px-3 py-2 rounded-lg border border-[rgba(139,94,60,0.22)] hover:bg-[rgba(210,180,140,0.22)]">
+                                <span>discord.gg/oratoria</span><span class="text-xs text-[var(--dark)]/60">Discord</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="profile" class="hidden-section rounded-2xl soft-shadow card-surface border border-[rgba(139,94,60,0.18)] p-6 md:p-8">
+                <div class="flex flex-wrap items-end justify-between gap-3">
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-[var(--dark)]">Your Profile</h3>
+                        <p class="text-[var(--ink)]/80">Participation, teams, certificates, friends, and settings — all here</p>
+                    </div>
+                    <button id="resetDemo" class="text-sm px-3 py-2 rounded-lg border border-[rgba(139,94,60,0.25)] hover:bg-[rgba(210,180,140,0.18)]">Reset demo data</button>
+                </div>
+
+                <div class="mt-6 grid md:grid-cols-4 gap-5">
+                    <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                        <p class="text-sm text-[var(--dark)]/70">Display name</p>
+                        <p id="overviewName" class="text-xl font-bold">Alex Rivera</p>
+                    </div>
+                    <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                        <p class="text-sm text-[var(--dark)]/70">Participations</p>
+                        <p id="overviewParticipations" class="text-xl font-bold">0</p>
+                    </div>
+                    <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                        <p class="text-sm text-[var(--dark)]/70">Teams</p>
+                        <p id="overviewTeams" class="text-xl font-bold">0</p>
+                    </div>
+                    <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                        <p class="text-sm text-[var(--dark)]/70">Friends</p>
+                        <p id="overviewFriends" class="text-xl font-bold">0</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 grid lg:grid-cols-3 gap-6">
+                    <div class="lg:col-span-2 space-y-6">
+                        <div class="rounded-xl p-5 border border-[rgba(139,94,60,0.22)] bg-[rgba(250,241,226,0.7)]">
+                            <div class="flex items-center justify-between">
+                                <h4 class="font-bold text-[var(--dark)]">Previous Participations</h4>
+                            </div>
+                            <div id="participationsList" class="mt-4 space-y-3"></div>
+                        </div>
+
+                        <div class="rounded-xl p-5 border border-[rgba(139,94,60,0.22)] bg-[rgba(250,241,226,0.7)]">
+                            <div class="flex items-center justify-between">
+                                <h4 class="font-bold text-[var(--dark)]">Certificates</h4>
+                                <button id="generateAllCerts" class="text-sm px-3 py-2 rounded-lg bg-[var(--lightBrown)] text-white">Generate all</button>
+                            </div>
+                            <p class="text-sm text-[var(--ink)]/70 mt-2">Create a certificate for any past event and download it.</p>
+                            <div id="certificatesList" class="mt-4 grid sm:grid-cols-2 gap-4"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="rounded-xl p-5 border border-[rgba(139,94,60,0.22)] bg-[rgba(250,241,226,0.7)]">
+                            <h4 class="font-bold text-[var(--dark)]">Teams</h4>
+                            <form id="teamForm" class="mt-3 flex gap-2 items-end">
+                                <div class="flex-1">
+                                    <label class="text-sm text-[var(--dark)]/70">Team name</label>
+                                    <input id="teamName" type="text" required placeholder="e.g. Tan Titans" class="mt-1 w-full rounded-lg px-3 py-2 border border-[rgba(139,94,60,0.25)] bg-[#FFF8ED] focus:outline-none focus:ring-2 focus:ring-[rgba(139,94,60,0.25)]">
+                                </div>
+                                <div>
+                                    <label class="text-sm text-[var(--dark)]/70">Emoji</label>
+                                    <input id="teamEmoji" type="text" maxlength="2" placeholder="🟤" class="mt-1 w-20 rounded-lg px-3 py-2 border border-[rgba(139,94,60,0.25)] bg-[#FFF8ED]">
+                                </div>
+                                <button class="px-4 py-2 rounded-lg bg-[var(--lightBrown)] text-white">Create</button>
+                            </form>
+                            <div id="teamsList" class="mt-4 space-y-3"></div>
+                        </div>
+
+                        <div class="rounded-xl p-5 border border-[rgba(139,94,60,0.22)] bg-[rgba(250,241,226,0.7)]">
+                            <div class="flex items-center justify-between">
+                                <h4 class="font-bold text-[var(--dark)]">Friends</h4>
+                                <form id="friendForm" class="flex gap-2" autocomplete="off">
+                                    <input id="friendName" placeholder="Add friend by name" class="rounded-lg px-3 py-2 border border-[rgba(139,94,60,0.25)] bg-[#FFF8ED] focus:outline-none focus:ring-2 focus:ring-[rgba(139,94,60,0.25)]">
+                                    <button class="px-3 py-2 rounded-lg bg-[var(--brown)] text-white">Add</button>
+                                </form>
+                            </div>
+                            <div id="friendsList" class="mt-4 space-y-2"></div>
+                        </div>
+
+                        <div class="rounded-xl p-5 border border-[rgba(139,94,60,0.22)] bg-[rgba(250,241,226,0.7)]">
+                            <h4 class="font-bold text-[var(--dark)]">User Settings</h4>
+                            <form id="settingsForm" class="mt-3 space-y-3">
+                                <div class="grid grid-cols-1 gap-3">
+                                    <div>
+                                        <label class="text-sm text-[var(--dark)]/70">Display name</label>
+                                        <input id="displayName" class="mt-1 w-full rounded-lg px-3 py-2 border border-[rgba(139,94,60,0.25)] bg-[#FFF8ED]" placeholder="Your name">
+                                    </div>
+                                    <div>
+                                        <label class="text-sm text-[var(--dark)]/70">Bio</label>
+                                        <textarea id="bio" rows="2" class="mt-1 w-full rounded-lg px-3 py-2 border border-[rgba(139,94,60,0.25)] bg-[#FFF8ED]" placeholder="A line about you"></textarea>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <input id="notifications" type="checkbox" class="w-4 h-4 accent-[var(--lightBrown)]">
+                                        <label for="notifications" class="text-sm text-[var(--dark)]/80">Enable event notifications</label>
+                                    </div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button class="px-4 py-2 rounded-lg bg-[var(--lightBrown)] text-white">Save</button>
+                                    <button id="randomizeName" type="button" class="px-4 py-2 rounded-lg border border-[rgba(139,94,60,0.25)] hover:bg-[rgba(210,180,140,0.18)]">Randomize</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="hidden-section rounded-2xl soft-shadow card-surface border border-[rgba(139,94,60,0.18)] p-6 md:p-8">
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-1">
+                        <h3 class="text-2xl font-extrabold text-[var(--dark)]">Our Mission</h3>
+                        <p class="mt-3 text-[var(--ink)]/85">
+                            Oratoria exists to make debate welcoming and practical. We’re not a school organization — we’re a self-started
+                            collective of unrelated students who believe debate is a craft anyone can learn. We emphasize clarity, empathy,
+                            and community-building through argument.
+                        </p>
+                        <ul class="mt-4 space-y-2">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-1">🗣️</span>
+                                <span>Practice persuasive speaking with supportive feedback</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-1">🤝</span>
+                                <span>Connect across backgrounds, schools, and interests</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-1">🌱</span>
+                                <span>Grow through consistent workshops and friendly scrims</span>
+                            </li>
+                        </ul>
+                        <button data-tab-jump="contact" class="mt-5 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[var(--lightBrown)] text-white">
+                            Say hello
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="lg:col-span-2">
+                        <h4 class="font-bold text-[var(--dark)]">Event Timeline</h4>
+                        <div class="relative timeline mt-4 pl-8 space-y-5">
+                            <div class="relative">
+                                <span class="absolute left-[-0.1rem] top-1 w-5 h-5 rounded-full bg-[var(--lightBrown)] border-2 border-white soft-shadow"></span>
+                                <div class="rounded-xl p-4 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                                    <p class="text-xs uppercase tracking-wider text-[var(--dark)]/70">2025 • Spring</p>
+                                    <p class="font-semibold">Spring Invitational</p>
+                                    <p class="text-[var(--ink)]/80">Multi-format rounds with peer adjudication and feedback circles.</p>
+                                </div>
+                            </div>
+                            <div class="relative">
+                                <span class="absolute left-[-0.1rem] top-1 w-5 h-5 rounded-full bg-[var(--lightBrown)] border-2 border-white soft-shadow"></span>
+                                <div class="rounded-xl p-4 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                                    <p class="text-xs uppercase tracking-wider text-[var(--dark)]/70">2025 • Summer</p>
+                                    <p class="font-semibold">Lightning Rounds</p>
+                                    <p class="text-[var(--ink)]/80">Fast-paced micro-debates — short prep, sharp delivery, big fun.</p>
+                                </div>
+                            </div>
+                            <div class="relative">
+                                <span class="absolute left-[-0.1rem] top-1 w-5 h-5 rounded-full bg-[var(--lightBrown)] border-2 border-white soft-shadow"></span>
+                                <div class="rounded-xl p-4 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)]">
+                                    <p class="text-xs uppercase tracking-wider text-[var(--dark)]/70">2025 • Fall</p>
+                                    <p class="font-semibold">Community Forums</p>
+                                    <p class="text-[var(--ink)]/80">Topic nights on current issues with mixed-ability teams.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10">
+                    <h4 class="font-bold text-[var(--dark)]">Meet the Team</h4>
+                    <div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)] text-center">
+                            <svg viewBox="0 0 80 80" class="mx-auto w-16 h-16">
+                                <circle cx="40" cy="40" r="38" fill="#EBD7BF" stroke="#C19A6B" stroke-width="3"/>
+                                <circle cx="40" cy="32" r="12" fill="#C19A6B"/>
+                                <rect x="20" y="48" width="40" height="18" rx="9" fill="#8B5E3C"/>
+                            </svg>
+                            <p class="mt-3 font-semibold">Kai Thompson</p>
+                            <p class="text-sm text-[var(--ink)]/70">Organizer • Formats</p>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)] text-center">
+                            <svg viewBox="0 0 80 80" class="mx-auto w-16 h-16">
+                                <circle cx="40" cy="40" r="38" fill="#EBD7BF" stroke="#C19A6B" stroke-width="3"/>
+                                <circle cx="40" cy="32" r="12" fill="#C19A6B"/>
+                                <rect x="20" y="48" width="40" height="18" rx="9" fill="#8B5E3C"/>
+                            </svg>
+                            <p class="mt-3 font-semibold">Mina Patel</p>
+                            <p class="text-sm text-[var(--ink)]/70">Workshops • Community</p>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)] text-center">
+                            <svg viewBox="0 0 80 80" class="mx-auto w-16 h-16">
+                                <circle cx="40" cy="40" r="38" fill="#EBD7BF" stroke="#C19A6B" stroke-width="3"/>
+                                <circle cx="40" cy="32" r="12" fill="#C19A6B"/>
+                                <rect x="20" y="48" width="40" height="18" rx="9" fill="#8B5E3C"/>
+                            </svg>
+                            <p class="mt-3 font-semibold">Omar Reyes</p>
+                            <p class="text-sm text-[var(--ink)]/70">Logistics • Scrims</p>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[rgba(210,180,140,0.18)] border border-[rgba(139,94,60,0.22)] text-center">
+                            <svg viewBox="0 0 80 80" class="mx-auto w-16 h-16">
+                                <circle cx="40" cy="40" r="38" fill="#EBD7BF" stroke="#C19A6B" stroke-width="3"/>
+                                <circle cx="40" cy="32" r="12" fill="#C19A6B"/>
+                                <rect x="20" y="48" width="40" height="18" rx="9" fill="#8B5E3C"/>
+                            </svg>
+                            <p class="mt-3 font-semibold">Sora Nguyen</p>
+                            <p class="text-sm text-[var(--ink)]/70">Outreach • Media</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="mt-6 md:mt-10 text-center text-sm text-[var(--dark)]/70">
+            <p>Oratoria • Independent debate club • Est. 2024</p>
+        </footer>
+    </div>
+
+    <div id="certModal" class="fixed inset-0 bg-black/40 z-50 hidden items-center justify-center p-4">
+        <div class="w-full max-w-3xl rounded-2xl bg-[#FFF7ED] border border-[rgba(139,94,60,0.35)] soft-shadow overflow-hidden">
+            <div class="flex items-center justify-between px-4 md:px-6 py-3 bg-[rgba(210,180,140,0.25)] border-b border-[rgba(139,94,60,0.2)]">
+                <p class="font-semibold text-[var(--dark)]">Certificate Preview</p>
+                <button id="closeCert" class="px-3 py-1.5 rounded-lg hover:bg-[rgba(210,180,140,0.35)]">Close</button>
+            </div>
+            <div class="p-4 md:p-6">
+                <div class="cert-wrap rounded-xl p-3 md:p-5">
+                    <canvas id="certCanvas" width="1200" height="800" class="w-full h-auto rounded-lg border border-[rgba(139,94,60,0.25)] bg-[#FFFDF8]"></canvas>
+                </div>
+                <div class="mt-4 flex items-center justify-between">
+                    <div class="text-sm text-[var(--ink)]/70">Tip: Right after downloading, you can share it anywhere.</div>
+                    <div class="flex gap-2">
+                        <button id="downloadCert" class="px-4 py-2 rounded-lg bg-[var(--lightBrown)] text-white">Download PNG</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toasts" class="fixed bottom-4 right-4 z-50 space-y-2"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

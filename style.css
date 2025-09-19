@@ -1,0 +1,84 @@
+:root{
+    --tan:#D2B48C;
+    --lightTan:#F3E6D0;
+    --lighterTan:#FAF1E2;
+    --brown:#8B5E3C;
+    --lightBrown:#C19A6B;
+    --dark:#3E2C1C;
+    --ink:#2B2017;
+    --accent:#B07B4A;
+}
+/* Soft textured background */
+body{
+    background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(255,255,255,0.12), transparent 60%),
+        radial-gradient(1000px 500px at 110% 110%, rgba(0,0,0,0.06), transparent 60%),
+        linear-gradient(135deg, #F0E1CB, #E5CBA8, #D7BA95, #EBD7BF);
+    background-size: cover;
+    color: var(--ink);
+}
+/* Soft glassy card */
+.card-surface{
+    background: linear-gradient(180deg, rgba(255,255,255,0.55), rgba(255,255,255,0.38));
+    backdrop-filter: blur(8px);
+}
+/* Brand gradient */
+.brand-grad{
+    background: linear-gradient(90deg, var(--brown), var(--lightBrown));
+}
+/* Focus ring */
+.focus-ring:focus{
+    outline: 3px solid rgba(139,94,60,0.35);
+    outline-offset: 2px;
+}
+/* Subtle shadow */
+.soft-shadow{
+    box-shadow:
+        0 10px 30px rgba(43,32,23,0.12),
+        inset 0 1px 0 rgba(255,255,255,0.25);
+}
+/* Hide sections */
+.hidden-section{ display:none; }
+
+/* Badge styles */
+.badge{
+    background: rgba(209,165,113,0.2);
+    color: var(--dark);
+    border: 1px solid rgba(139,94,60,0.2);
+}
+
+/* Timeline line */
+.timeline:before{
+    content:"";
+    position:absolute;
+    left: 1rem;
+    top:0;
+    bottom:0;
+    width:3px;
+    background: linear-gradient(var(--lightBrown), var(--tan));
+    border-radius: 2px;
+}
+
+/* Toasts */
+.toast{
+    animation: slideIn .35s ease-out;
+}
+@keyframes slideIn{
+    from{ transform: translateY(10px); opacity: 0;}
+    to{ transform: translateY(0); opacity: 1;}
+}
+
+/* Pretty switches */
+.switch input:checked + span{
+    background: linear-gradient(90deg, var(--lightBrown), var(--tan));
+}
+.switch input:checked + span > b{
+    transform: translateX(1.25rem);
+    background: #fff4ea;
+}
+
+/* Certificate canvas wrapper */
+.cert-wrap{
+    background: #FFF7ED;
+    border: 2px dashed rgba(176,123,74,0.35);
+}
